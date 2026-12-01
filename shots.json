@@ -1,0 +1,5 @@
+[
+  {"name": "1-day-gather.png", "query": "?shot=day&seed=1"},
+  {"name": "2-night-threat.png", "query": "?shot=night&seed=1"},
+  {"name": "3-craft-campfire.png", "query": "?shot=craft&seed=1"}
+]
